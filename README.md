@@ -18,24 +18,7 @@ OpsAgent addresses the critical challenge of rapid incident response in cloud op
 
 ## 🏗️ Architecture
 
-```
-┌─────────────┐      ┌──────────────┐      ┌─────────────┐
-│   Frontend  │─────▶│   Backend    │─────▶│  NVIDIA NIM │
-│  (Next.js)  │      │  (FastAPI)   │      │ (Reasoning) │
-└─────────────┘      └──────────────┘      └─────────────┘
-                            │
-                            ▼
-                     ┌──────────────┐      ┌─────────────┐
-                     │ Vector Store │◀─────│  NVIDIA NIM │
-                     │   (FAISS)    │      │ (Embedding) │
-                     └──────────────┘      └─────────────┘
-                            │
-                            ▼
-                     ┌──────────────┐
-                     │  AWS S3/Sage │
-                     │    Maker     │
-                     └──────────────┘
-```
+![OpsAgent Architecture](https://github.com/KhanRayyan3622/opsagent/raw/main/images/architecture.png)
 
 ## 🚀 Quick Start
 
@@ -303,4 +286,5 @@ For issues or questions, open a GitHub issue or contact the team.
 ---
 
 **Built for NVIDIA AWS Hackathon 2024**
+
 
